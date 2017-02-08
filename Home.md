@@ -1,6 +1,7 @@
-                                               #  Advanced Software Engineering				
-#                                                     Lab Assignment 3
-#                                                                                   
+                                              
+			                                             
+                                                       ** Lab Assignment 3**
+                                                                                 
                                                                                        Harish Kolla
                                                                                         Class Id:44
 
@@ -22,7 +23,9 @@ This web application is designed to provide user to login through social media l
 ![](https://github.com/HarishKolla533/Lab3/blob/master/Documentation/Wireframes/Barcode%20scanner%20wireframe.PNG)
 
 **Web Application Pages:**
+
 **Login Page:**
+
 	This is the Login page of the Web Application. This login page two ways of signing in one is if to provide credentials and login and the other is to login using social media accounts like gmail.
 
 ![](https://github.com/HarishKolla533/Lab3/blob/master/Documentation/Screenshots/Login%20Page.PNG)
@@ -45,7 +48,6 @@ This web application is designed to provide user to login through social media l
 ![](https://github.com/HarishKolla533/Lab3/blob/master/Documentation/Screenshots/FaceDetection%20output1.PNG)
 
 **Barcode Scanner Page:**
-	
 	Barcode scanner functionality has been developed by using inlite api. Which accepts url of the image having barcode as input and displays the image and data related to the barcode like data, text, type etc 
 
 ![](https://github.com/HarishKolla533/Lab3/blob/master/Documentation/Screenshots/BarcodeScanner%20HomePage.PNG)
