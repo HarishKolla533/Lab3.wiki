@@ -26,7 +26,7 @@ This web application is designed to provide user to login through social media l
 
 **Login Page:**
 
-	This is the Login page of the Web Application. This login page two ways of signing in one is if to provide credentials and login and the other is to login using social media accounts like gmail.
+This is the Login page of the Web Application. This login page two ways of signing in one is if to provide credentials and login and the other is to login using social media accounts like gmail.
 
 ![](https://github.com/HarishKolla533/Lab3/blob/master/Documentation/Screenshots/Login%20Page.PNG)
 
@@ -54,5 +54,14 @@ This web application is designed to provide user to login through social media l
 
 ![](https://github.com/HarishKolla533/Lab3/blob/master/Documentation/Screenshots/BarcodescannerOutput1.PNG)
 
-![](https://github.com/HarishKolla533/Lab3/blob/master/Documentation/Screenshots/Barcodescanner%20output1.PNG)
+**Alchemy Page:**
+
+AlchemyAPI is a company that uses machine learning (specifically, deep learning) to do natural language processing (specifically, semantic text analysis, including sentiment analysis) and computer vision (specifically, face detection and recognition) for its clients both over the cloud and on-premsis.
+
+![](https://github.com/HarishKolla533/Lab3/blob/master/Documentation/Screenshots/Alechmy%20homepage.PNG)
+
+![](https://github.com/HarishKolla533/Lab3/blob/master/Documentation/Screenshots/Alechmy%20Output.png)
+
+
+
 
